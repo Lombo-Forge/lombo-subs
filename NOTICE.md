@@ -9,3 +9,4 @@ what this works with.
 ## Credits
 
 - Cinzel (type for the banner): SIL Open Font License 1.1.
+- Talks to Bazarr over its HTTP API, as documented by that project. No Bazarr code is included.
