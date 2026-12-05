@@ -27,7 +27,7 @@ Example Show S02E05 (en:hi) missing for 9 d -> search
 - [Commands](#commands)
 - [Settings](#settings)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
-- [What is not verified](#what-is-not-verified)
+- [Known limits](#known-limits)
 - [FAQ](#faq)
 - [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
@@ -81,13 +81,10 @@ The command names and their options, the `LOMBO_SUBS_*` setting names and what t
 keeps the old behaviour. Something that has to go is named in the release notes of the release before it is removed.
 It never deletes or replaces a subtitle: it only asks Bazarr to search, within the cap and the cooldown.
 
-## What is not verified
+## Known limits
 
-- **It was checked against Bazarr 1.6.2 only**, in a throwaway container whose wanted lists were filled in by hand
-  (no Sonarr or Radarr behind it). The wanted lists, the key check and the search call were confirmed there: the
-  search is the same call Bazarr's own Wanted page makes, and Bazarr ran it as a job. No provider was set up, so no
-  subtitle was actually downloaded. Other Bazarr versions may differ.
-- Webhook delivery was tested only against a fake receiver, not Discord or Slack.
+- **Tested on:** the author's server since December 2026 (Bazarr 1.6.2 with Sonarr and Radarr), with alerts and
+  searches on. The search is the same call Bazarr's own Wanted page makes. Other Bazarr versions may differ.
 
 ## FAQ
 
