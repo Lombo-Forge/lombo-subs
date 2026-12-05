@@ -19,5 +19,8 @@ Ask one question at a time and use the answers; never assume a layout.
    and `lombo-subs plan` to walk through what it lists.
 6. **Alerts and searches:** ask for a webhook (Discord, Slack, or a bridge). Explain that every search uses their
    Bazarr providers' quotas; pick `MAX_SEARCHES_PER_RUN` with them (0 = report only). Only then set `DRY_RUN=false`.
+7. **More than the basic install?** If they want the list in their own dashboard, follow `docs/integrate.md` step by
+   step and fit it to their project (their web framework, their compose file); end with its "Check that it works" list.
+   If they had a list of their own before, seed the state file with its dates as that page says, before the first round.
 
 Say plainly that it was checked against Bazarr 1.6.2 only; `doctor` checks the basics.

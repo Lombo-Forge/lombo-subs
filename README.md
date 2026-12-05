@@ -45,6 +45,9 @@ Example Show S02E05 (en:hi) missing for 9 d -> search
 It starts in dry-run mode: it keeps its clocks but sends nothing and searches nothing. After a week, `lombo-subs plan`
 shows what it would report and search; set `LOMBO_SUBS_DRY_RUN=false` when you are happy.
 
+**Building it into your own dashboard** (a card listing what is still missing): follow
+[docs/integrate.md](docs/integrate.md). It is written so a coding agent can follow it and fit it to your project.
+
 ## Commands
 
 | Command | What it does |
